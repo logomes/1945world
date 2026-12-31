@@ -1,4 +1,21 @@
 {
   "format": 1,
-  "messages": []
+  "messages": [
+    {
+      "id": "teste-2026-12-31",
+      "kind": "news",
+      "title": {
+        "pt": "Teste de aviso",
+        "en": "Test notice",
+        "es": "Aviso de prueba"
+      },
+      "body": {
+        "pt": "Se você está lendo isto, os avisos já chegam pelo site.",
+        "en": "If you are reading this, notices already arrive from the site.",
+        "es": "Si estás leyendo esto, los avisos ya llegan desde el sitio."
+      },
+      "from": "2026-12-31T12:00:00Z",
+      "until": "2027-01-07T12:00:00Z"
+    }
+  ]
 }
